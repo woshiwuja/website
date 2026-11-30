@@ -1,21 +1,56 @@
 <!doctype html>
 <html lang="{{ site.Language.LanguageCode }}">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
-  <style>
-    @font-face { font-family: Iosevka; src: url({{ "fonts/iosevka-400.woff2" | relURL }}) format("woff2"); font-weight: 400; font-display: swap; }
-    @font-face { font-family: Iosevka; src: url({{ "fonts/iosevka-700.woff2" | relURL }}) format("woff2"); font-weight: 700; font-display: swap; }
-    /* kitty theme "st" */
-    :root { color-scheme: dark; --bg: #114488; --fg: #ffffff; }
-    body { background: var(--bg); color: var(--fg); font: 14px/1.5 Iosevka, monospace; max-width: 80ch; margin: 0 auto; padding: 1rem; }
-    a { color: var(--fg); }
-    ::selection { background: var(--fg); color: var(--bg); }
-  </style>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
+	<style>
+		@font-face {
+			font-family: Iosevka;
+			src: url({{ "fonts/iosevka-400.woff2" | relURL }}) format("woff2");
+			font-weight: 400;
+			font-display: swap;
+		}
+
+		@font-face {
+			font-family: Iosevka;
+			src: url({{ "fonts/iosevka-700.woff2" | relURL }}) format("woff2");
+			font-weight: 700;
+			font-display: swap;
+		}
+
+		/* kitty theme "st" */
+		:root {
+			color-scheme: dark;
+			--bg: #114488;
+			--fg: #ffffff;
+		}
+
+		body {
+			background: var(--bg);
+			color: var(--fg);
+			font: 14px/1.5 Iosevka, monospace;
+			max-width: 80ch;
+			margin: 0 auto;
+			padding: 1rem;
+		}
+
+		a {
+			color: var(--fg);
+		}
+
+		::selection {
+			background: var(--fg);
+			color: var(--bg);
+		}
+	</style>
 </head>
+
 <body>
-  <header><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></header>
-  <main>{{ block "main" . }}{{ end }}</main>
+	<header><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></header>
+	<header><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></header>
+	<main>{{ block "main" . }}{{ end }}</main>
 </body>
+
 </html>
