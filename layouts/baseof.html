@@ -6,7 +6,7 @@
   <title>{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}</title>
 </head>
 <body>
-  <header><a href="{{ "/" | relURL }}">{{ site.Title }}</a></header>
+  <header><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></header>
   <main>{{ block "main" . }}{{ end }}</main>
 </body>
 </html>
