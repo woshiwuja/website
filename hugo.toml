@@ -1,3 +1,6 @@
 baseURL = "https://woshiwuja.github.io/website/"
 languageCode = "en-us"
 title = "Woshiwuja Blog"
+
+[markup.goldmark.renderer]
+unsafe = true
