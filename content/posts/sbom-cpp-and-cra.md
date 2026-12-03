@@ -1,6 +1,6 @@
 ---
 title: SBOMs, C++ and CRA
-date: 2026-12-2
+date: 2026-12-02
 ---
 
 Lately my work has been mostly about compliance to the CRA.
