@@ -41,6 +41,19 @@
 			color: var(--fg);
 		}
 
+		/* !important: Hugo/Chroma mette colori inline su pre e span */
+		pre {
+			background: #fff !important;
+			border: 2px solid #0a2a55;
+			padding: 0.5rem;
+			overflow-x: auto;
+		}
+
+		pre,
+		pre * {
+			color: #000 !important;
+		}
+
 		::selection {
 			background: var(--fg);
 			color: var(--bg);
